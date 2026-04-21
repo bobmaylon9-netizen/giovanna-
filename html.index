@@ -1,0 +1,63 @@
+<!DOCTYPE html><html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exclusive Access</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .container {
+      text-align: center;
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 40px rgba(255, 215, 0, 0.3);
+      max-width: 400px;
+    }
+    img {
+      width: 100%;
+      border-radius: 15px;
+      margin-bottom: 20px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 10px;
+      color: gold;
+    }
+    p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+    a {
+      display: inline-block;
+      padding: 15px 25px;
+      background: gold;
+      color: #000;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    a:hover {
+      background: #fff;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <img src="SUA-IMAGEM-AQUI.jpg" alt="Preview">
+    <h1>Acesso Exclusivo 🔥</h1>
+    <p>Conteúdos que você não vai encontrar em nenhum outro lugar… Clique abaixo e entre agora no meu Telegram privado.</p>
+    <a href="https://t.me/Giovanna_gigi" target="_blank">ENTRAR NO TELEGRAM</a>
+  </div>
+</body>
+</html>
